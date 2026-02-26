@@ -1,0 +1,150 @@
+:root {
+  color: #1f2933;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(160deg, #f0f4f8 0%, #d9e2ec 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+input,
+select,
+textarea,
+button {
+  border: 1px solid #bcccdc;
+  border-radius: 8px;
+  font: inherit;
+  padding: 0.55rem 0.7rem;
+}
+
+button {
+  background: #334e68;
+  color: #fff;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #b42318;
+}
+
+.layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1.35fr 1fr;
+  margin: 0 auto;
+  max-width: 1400px;
+  padding: 1rem;
+}
+
+.builder,
+.preview {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.builder h1 {
+  margin: 0;
+}
+
+.muted {
+  color: #52606d;
+}
+
+.message {
+  color: #03543f;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.85rem;
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.card-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.inline-grid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.ability-grid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ability-grid label,
+.inline-grid label {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.dynamic-row {
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.55rem;
+}
+
+.stack {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.stat-block {
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  padding: 1rem;
+  position: sticky;
+  top: 0.8rem;
+}
+
+.stat-block h2 {
+  margin: 0;
+}
+
+.ability-preview {
+  display: grid;
+  gap: 0.35rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ability-preview div {
+  align-items: center;
+  background: #f0f4f8;
+  border-radius: 8px;
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.4rem;
+}
+
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-block {
+    position: static;
+  }
+}

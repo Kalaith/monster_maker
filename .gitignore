@@ -1,29 +1,48 @@
 
-# Backup files
-# Build artifacts (if any)
-# Environment files
-# IDE files
-# Logs
-# OS generated files
-# Temporary files
-*.backup
-*.bak
+# Environment
+.env
+.env.*
+!.env.example
+!.env.production.example
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Frontend dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/.eslintcache
+frontend/.stylelintcache
+frontend/tsconfig.tsbuildinfo
+
+# Generic build artifacts
+build/
+dist/
+out/
+
+# Logs and temp files
 *.log
-*.swo
-*.swp
-*.temp
+*.log.*
 *.tmp
-._*
+*.temp
+tmp/
+temp/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
 .DS_Store
 .DS_Store?
-.env
-.env.local
-.idea/
+._*
 .Spotlight-V100
 .Trashes
-.vscode/
-/build/
-/dist/
-ehthumbs.db
-mcp
 Thumbs.db
+ehthumbs.db
